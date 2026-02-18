@@ -11,6 +11,9 @@ app.post('/api/analyze', async (req, res) => {
     if (!code || !error) {
       return res.status(400).json({ content: '' });
     }
+    if (!process.env.MISTRAL_API_KEY) {
+      return res.status(500).json({ content: '' });
+    }
 
     const prompt = `You are a debugging expert. Analyze this code and error message:
 
@@ -32,7 +35,7 @@ Provide a detailed analysis in the following JSON format:
     const response = await fetch('https://api.mistral.ai/v1/chat/completions', {
       method: 'POST',
       headers: {
-        'Authorization': `Bearer ${process.env.MISTRAL_API_KEY}`,
+        Authorization: `Bearer ${process.env.MISTRAL_API_KEY}`,
         'Content-Type': 'application/json'
       },
       body: JSON.stringify({
@@ -40,6 +43,7 @@ Provide a detailed analysis in the following JSON format:
         messages: [{ role: 'user', content: prompt }]
       })
     });
+
 
     if (!response.ok) {
       return res.status(502).json({ content: '' });
