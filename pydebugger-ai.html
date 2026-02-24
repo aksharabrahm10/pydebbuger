@@ -21,7 +21,7 @@
         
         body {
             font-family: 'Outfit', sans-serif;
-            background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+            background: #0b1220;
             color: #e2e8f0;
             min-height: 100vh;
             overflow-x: hidden;
@@ -41,8 +41,8 @@
             opacity: 0.03;
             pointer-events: none;
             background-image: 
-                repeating-linear-gradient(0deg, transparent, transparent 2px, #10b981 2px, #10b981 4px),
-                repeating-linear-gradient(90deg, transparent, transparent 2px, #10b981 2px, #10b981 4px);
+                repeating-linear-gradient(0deg, transparent, transparent 2px, #7dd3fc 2px, #7dd3fc 4px),
+                repeating-linear-gradient(90deg, transparent, transparent 2px, #7dd3fc 2px, #7dd3fc 4px);
             background-size: 50px 50px;
             animation: grid-flow 20s linear infinite;
         }
@@ -53,18 +53,18 @@
         }
         
         /* Glow Effects */
-        .glow-green {
-            box-shadow: 0 0 20px rgba(16, 185, 129, 0.3);
+        .glow-blue {
+            box-shadow: 0 0 20px rgba(56, 189, 248, 0.28);
         }
         
-        .glow-green-strong {
-            box-shadow: 0 0 30px rgba(16, 185, 129, 0.5), 0 0 60px rgba(16, 185, 129, 0.2);
+        .glow-blue-strong {
+            box-shadow: 0 0 30px rgba(14, 165, 233, 0.36), 0 0 60px rgba(56, 189, 248, 0.18);
         }
         
         /* Code Block Styling */
         .code-block {
             background: rgba(15, 23, 42, 0.8);
-            border: 1px solid rgba(16, 185, 129, 0.2);
+            border: 1px solid rgba(56, 189, 248, 0.18);
             border-radius: 8px;
             font-size: 14px;
             line-height: 1.6;
@@ -72,7 +72,7 @@
         
         /* Animated Button */
         .btn-primary {
-            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            background: linear-gradient(135deg, #7dd3fc 0%, #0284c7 100%);
             position: relative;
             overflow: hidden;
             transition: all 0.3s ease;
@@ -80,7 +80,7 @@
         
         .btn-primary:hover {
             transform: translateY(-2px);
-            box-shadow: 0 10px 30px rgba(16, 185, 129, 0.4);
+            box-shadow: 0 10px 30px rgba(56, 189, 248, 0.3);
         }
         
         .btn-primary::before {
@@ -116,7 +116,7 @@
         
         .card-hover:hover {
             transform: translateY(-5px);
-            box-shadow: 0 10px 40px rgba(16, 185, 129, 0.2);
+            box-shadow: 0 10px 40px rgba(56, 189, 248, 0.18);
         }
         
         /* Progress Bar Animation */
@@ -138,12 +138,12 @@
         }
         
         ::-webkit-scrollbar-thumb {
-            background: #10b981;
+            background: #7dd3fc;
             border-radius: 5px;
         }
         
         ::-webkit-scrollbar-thumb:hover {
-            background: #059669;
+            background: #0284c7;
         }
         
         /* Badge Styles */
@@ -159,9 +159,9 @@
         }
         
         .badge-success {
-            background: rgba(16, 185, 129, 0.2);
-            color: #10b981;
-            border: 1px solid rgba(16, 185, 129, 0.4);
+            background: rgba(56, 189, 248, 0.18);
+            color: #7dd3fc;
+            border: 1px solid rgba(56, 189, 248, 0.3);
         }
         
         .badge-warning {
@@ -179,8 +179,8 @@
         /* Input Focus */
         textarea:focus, input:focus {
             outline: none;
-            border-color: #10b981;
-            box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.1);
+            border-color: #7dd3fc;
+            box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.16);
         }
         
         /* Achievement Animation */
@@ -499,10 +499,16 @@
                 <div className="min-h-screen flex items-center justify-center px-4">
                     <div className="w-full max-w-md">
                         <div className="text-center mb-8">
-                            <div className="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-br from-green-500 to-emerald-600 rounded-2xl mb-4 glow-green-strong">
-                                <span className="text-4xl">🐍</span>
+                            <div className="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-br from-sky-500 to-cyan-600 rounded-2xl mb-4 glow-blue-strong">
+                                <svg className="w-11 h-11 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                                    <rect x="5" y="7" width="14" height="10" rx="2"></rect>
+                                    <path d="M12 4v3"></path>
+                                    <circle cx="9" cy="12" r="1"></circle>
+                                    <circle cx="15" cy="12" r="1"></circle>
+                                    <path d="M10 15h4"></path>
+                                </svg>
                             </div>
-                            <h1 className="text-4xl font-bold mb-2 bg-gradient-to-r from-green-400 to-emerald-500 bg-clip-text text-transparent">
+                            <h1 className="text-4xl font-bold mb-2 bg-gradient-to-r from-sky-300 to-sky-400 bg-clip-text text-transparent">
                                 PyDebugger AI
                             </h1>
                             <p className="text-slate-400 text-lg">
@@ -510,7 +516,7 @@
                             </p>
                         </div>
 
-                        <div className="bg-slate-800/50 backdrop-blur-sm rounded-2xl p-8 border border-slate-700 glow-green">
+                        <div className="bg-slate-800/50 backdrop-blur-sm rounded-2xl p-8 border border-slate-700 glow-blue">
                             <form onSubmit={handleSubmit} className="space-y-6">
                                 {isSignup && (
                                     <div>
@@ -571,7 +577,7 @@
                             </form>
 
                             {message && (
-                                <div className="mt-4 bg-green-500/10 border border-green-500/30 text-green-400 px-4 py-3 rounded-lg text-sm">
+                                <div className="mt-4 bg-sky-500/10 border border-sky-400/30 text-sky-300 px-4 py-3 rounded-lg text-sm">
                                     {message}
                                 </div>
                             )}
@@ -581,7 +587,7 @@
                                 <button
                                     type="button"
                                     onClick={() => setIsSignup(!isSignup)}
-                                    className="ml-2 text-green-400 hover:text-green-300 underline"
+                                    className="ml-2 text-sky-300 hover:text-sky-200 underline"
                                 >
                                     {isSignup ? 'Sign in' : 'Create one'}
                                 </button>
@@ -601,15 +607,15 @@
                             </div>
 
                             {showDemo && (
-                                <div className="mt-6 p-4 bg-green-500/10 border border-green-500/30 rounded-lg">
-                                    <p className="text-green-400 text-sm font-medium mb-2">Demo Credentials:</p>
+                                <div className="mt-6 p-4 bg-sky-500/10 border border-sky-400/30 rounded-lg">
+                                    <p className="text-sky-300 text-sm font-medium mb-2">Demo Credentials:</p>
                                     <div className="code-font text-xs space-y-1 text-slate-300">
                                         <div>Email: {DEMO_CREDENTIALS.email}</div>
                                         <div>Password: {DEMO_CREDENTIALS.password}</div>
                                     </div>
                                     <button
                                         onClick={fillDemoCredentials}
-                                        className="mt-3 w-full bg-green-600 hover:bg-green-700 text-white text-sm font-medium py-2 px-4 rounded transition-colors"
+                                        className="mt-3 w-full bg-sky-600 hover:bg-sky-700 text-white text-sm font-medium py-2 px-4 rounded transition-colors"
                                     >
                                         Fill Demo Credentials
                                     </button>
@@ -628,10 +634,38 @@
         // Navigation Component
         function Navigation({ currentPage, setCurrentPage, currentUser, onLogout }) {
             const navItems = [
-                { id: 'debug', label: 'Debug', icon: '🔧' },
-                { id: 'dashboard', label: 'Dashboard', icon: '📊' },
-                { id: 'history', label: 'History', icon: '📜' }
+                { id: 'debug', label: 'Debug' },
+                { id: 'dashboard', label: 'Dashboard' },
+                { id: 'history', label: 'History' }
             ];
+            const navIcon = (id) => {
+                if (id === 'debug') {
+                    return (
+                        <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                            <path d="M14.7 6.3a2 2 0 0 0-2.8 0L5 13.2V19h5.8l6.9-6.9a2 2 0 0 0 0-2.8z"></path>
+                            <path d="M12 8l4 4"></path>
+                        </svg>
+                    );
+                }
+                if (id === 'dashboard') {
+                    return (
+                        <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                            <path d="M4 19h16"></path>
+                            <rect x="6" y="10" width="3" height="6" rx="1"></rect>
+                            <rect x="11" y="7" width="3" height="9" rx="1"></rect>
+                            <rect x="16" y="4" width="3" height="12" rx="1"></rect>
+                        </svg>
+                    );
+                }
+                return (
+                    <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <path d="M8 7h8"></path>
+                        <path d="M8 12h8"></path>
+                        <path d="M8 17h8"></path>
+                        <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                    </svg>
+                );
+            };
 
             return (
                 <nav className="bg-slate-800/80 backdrop-blur-sm border-b border-slate-700 sticky top-0 z-50">
@@ -639,8 +673,14 @@
                         <div className="flex items-center justify-between h-16">
                             <div className="flex items-center space-x-8">
                                 <div className="flex items-center space-x-3">
-                                    <div className="w-10 h-10 bg-gradient-to-br from-green-500 to-emerald-600 rounded-lg flex items-center justify-center">
-                                        <span className="text-2xl">🐍</span>
+                                    <div className="w-10 h-10 bg-gradient-to-br from-sky-500 to-cyan-600 rounded-lg flex items-center justify-center">
+                                        <svg className="w-6 h-6 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                                            <rect x="5" y="7" width="14" height="10" rx="2"></rect>
+                                            <path d="M12 4v3"></path>
+                                            <circle cx="9" cy="12" r="1"></circle>
+                                            <circle cx="15" cy="12" r="1"></circle>
+                                            <path d="M10 15h4"></path>
+                                        </svg>
                                     </div>
                                     <span className="text-xl font-bold text-white">PyDebugger AI</span>
                                 </div>
@@ -652,11 +692,11 @@
                                             onClick={() => setCurrentPage(item.id)}
                                             className={`px-4 py-2 rounded-lg font-medium transition-all ${
                                                 currentPage === item.id
-                                                    ? 'bg-green-600 text-white'
+                                                    ? 'bg-sky-600 text-white'
                                                     : 'text-slate-300 hover:bg-slate-700 hover:text-white'
                                             }`}
                                         >
-                                            <span className="mr-2">{item.icon}</span>
+                                            <span className="mr-2 inline-flex align-middle">{navIcon(item.id)}</span>
                                             {item.label}
                                         </button>
                                     ))}
@@ -776,7 +816,7 @@
                             </div>
                             <div className="text-right">
                                 <div className="text-sm text-slate-400">Total Sessions</div>
-                                <div className="text-3xl font-bold text-green-400">{totalSessions}</div>
+                                <div className="text-3xl font-bold text-sky-300">{totalSessions}</div>
                             </div>
                         </div>
                         <p className="text-xs text-slate-500">AI runs on the server, so no API key is required.</p>
@@ -824,7 +864,7 @@
                                             Analyzing...
                                         </span>
                                     ) : (
-                                        '🔍 Analyze Code'
+                                        'Analyze Code'
                                     )}
                                 </button>
                                 <button
@@ -840,19 +880,19 @@
                         <div>
                             {loading && (
                                 <div className="bg-slate-800/50 backdrop-blur-sm rounded-xl p-8 border border-slate-700 text-center">
-                                    <div className="inline-block animate-spin rounded-full h-16 w-16 border-4 border-slate-700 border-t-green-500 mb-4"></div>
+                                    <div className="inline-block animate-spin rounded-full h-16 w-16 border-4 border-slate-700 border-t-sky-400 mb-4"></div>
                                     <p className="text-slate-300 text-lg loading-pulse">Analyzing your code...</p>
                                 </div>
                             )}
 
                             {analysis && !loading && (
                                 <div className="space-y-6">
-                                    <div className="bg-slate-800/50 backdrop-blur-sm rounded-xl p-6 border border-slate-700 glow-green">
+                                    <div className="bg-slate-800/50 backdrop-blur-sm rounded-xl p-6 border border-slate-700 glow-blue">
                                         <div className="flex items-center mb-4">
                                             <span className="text-2xl mr-3">🎯</span>
                                             <div>
                                                 <h3 className="text-xl font-bold text-white">Error Type</h3>
-                                                <p className="text-green-400 font-medium">{analysis.errorType}</p>
+                                                <p className="text-sky-300 font-medium">{analysis.errorType}</p>
                                             </div>
                                         </div>
                                     </div>
@@ -876,7 +916,7 @@
                                             <span className="mr-2">✅</span> Corrected Code
                                         </h3>
                                         <div className="code-block p-4">
-                                            <pre className="code-font text-green-400 text-sm overflow-x-auto">{analysis.correctedCode}</pre>
+                                            <pre className="code-font text-sky-300 text-sm overflow-x-auto">{analysis.correctedCode}</pre>
                                         </div>
                                     </div>
 
@@ -887,7 +927,7 @@
                                         <ul className="space-y-2">
                                             {analysis.tips.map((tip, index) => (
                                                 <li key={index} className="flex items-start text-slate-300">
-                                                    <span className="text-green-400 mr-2">•</span>
+                                                    <span className="text-sky-300 mr-2">•</span>
                                                     <span>{tip}</span>
                                                 </li>
                                             ))}
@@ -928,15 +968,15 @@
                     <div className="grid sm:grid-cols-3 gap-4 mb-8">
                         <div className="bg-slate-800/50 rounded-xl border border-slate-700 p-5">
                             <div className="text-xs text-slate-400 mb-1">Total Sessions</div>
-                            <div className="text-3xl font-bold text-green-400">{sessions.length}</div>
+                            <div className="text-3xl font-bold text-sky-300">{sessions.length}</div>
                         </div>
                         <div className="bg-slate-800/50 rounded-xl border border-slate-700 p-5">
                             <div className="text-xs text-slate-400 mb-1">Success Rate</div>
-                            <div className="text-3xl font-bold text-green-400">{successRate}%</div>
+                            <div className="text-3xl font-bold text-sky-300">{successRate}%</div>
                         </div>
                         <div className="bg-slate-800/50 rounded-xl border border-slate-700 p-5">
                             <div className="text-xs text-slate-400 mb-1">Achievements</div>
-                            <div className="text-3xl font-bold text-green-400">{achievements.length}</div>
+                            <div className="text-3xl font-bold text-sky-300">{achievements.length}</div>
                         </div>
                     </div>
 
@@ -1035,8 +1075,8 @@
                                         onClick={() => setSelectedSession(session)}
                                         className={`bg-slate-800/50 backdrop-blur-sm rounded-lg p-4 border cursor-pointer transition-all ${
                                             selectedSession?.id === session.id
-                                                ? 'border-green-500 glow-green'
-                                                : 'border-slate-700 hover:border-green-500/50'
+                                                ? 'border-sky-400 glow-blue'
+                                                : 'border-slate-700 hover:border-sky-400/50'
                                         }`}
                                     >
                                         <div className="font-semibold text-white mb-1">{session.analysis?.errorType || 'Debug Result'}</div>
@@ -1083,7 +1123,7 @@
                                         <div className="bg-slate-800/50 backdrop-blur-sm rounded-xl p-6 border border-slate-700">
                                             <h3 className="text-lg font-bold text-white mb-3">Corrected Code</h3>
                                             <div className="code-block p-4">
-                                                <pre className="code-font text-green-400 text-sm overflow-x-auto">{selectedSession.analysis?.correctedCode}</pre>
+                                                <pre className="code-font text-sky-300 text-sm overflow-x-auto">{selectedSession.analysis?.correctedCode}</pre>
                                             </div>
                                         </div>
                                     </div>
@@ -1097,13 +1137,13 @@
         // Achievement Popup Component
         function AchievementPopup({ achievement }) {
             return (
-                <div className="fixed bottom-8 right-8 bg-gradient-to-br from-green-500 to-emerald-600 rounded-xl p-6 border-2 border-green-400 glow-green-strong achievement-popup max-w-sm z-50">
+                <div className="fixed bottom-8 right-8 bg-gradient-to-br from-sky-500 to-cyan-600 rounded-xl p-6 border-2 border-sky-300 glow-blue-strong achievement-popup max-w-sm z-50">
                     <div className="flex items-center space-x-4">
                         <div className="text-5xl">{achievement.icon}</div>
                         <div>
                             <div className="text-white font-bold text-lg mb-1">Achievement Unlocked!</div>
-                            <div className="text-green-100 font-semibold">{achievement.title}</div>
-                            <div className="text-green-50 text-sm">{achievement.description}</div>
+                            <div className="text-sky-100 font-semibold">{achievement.title}</div>
+                            <div className="text-sky-50 text-sm">{achievement.description}</div>
                         </div>
                     </div>
                 </div>
